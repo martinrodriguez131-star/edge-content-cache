@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-09",
-    "clue": "Edicto de 313 con el que el emperador Constantino garantizó la libertad de culto al cristianismo en el Imperio Romano",
+    "clue": "Edicto de 313 con el que los emperadores Constantino y Licinio garantizaron la libertad de culto, incluido el cristianismo, en el Imperio Romano",
     "options": [
       "Edicto de Milán",
       "Edicto de Nantes",
@@ -53,7 +53,7 @@
   },
   {
     "date": "2026-12-10",
-    "clue": "Papa medieval que renunció al papado en 1294, mencionado por Dante en el Infierno",
+    "clue": "Papa ermitaño que renunció al papado en 1294, apenas cinco meses después de ser elegido",
     "options": [
       "Celestino V",
       "Bonifacio VIII",
@@ -79,7 +79,7 @@
   },
   {
     "date": "2026-12-11",
-    "clue": "Único país del mundo cuya bandera oficial no tiene forma rectangular",
+    "clue": "Único país del mundo cuya bandera oficial no es ni rectangular ni cuadrada",
     "options": [
       "Nepal",
       "Bután",
@@ -97,7 +97,7 @@
       "Tratado de Tordesillas",
       "Tratado de Zaragoza",
       "Tratado de Alcáçovas",
-      "Bula Intercaetera"
+      "Bula Inter caetera"
     ],
     "answer": "Tratado de Tordesillas",
     "cat": "Historia",
@@ -105,7 +105,7 @@
   },
   {
     "date": "2026-12-11",
-    "clue": "Único mar del mundo sin ninguna costa, rodeado enteramente por corrientes oceánicas y no por tierra",
+    "clue": "Único mar del mundo sin costas que lo delimiten: sus límites son corrientes oceánicas y no tierra",
     "options": [
       "Mar de los Sargazos",
       "Mar de Coral",
@@ -170,7 +170,7 @@
   },
   {
     "date": "2026-12-13",
-    "clue": "Único grupo de mamíferos que pone huevos en lugar de parir crías vivas",
+    "clue": "Único grupo de mamíferos actuales que pone huevos en lugar de parir crías vivas",
     "options": [
       "Monotremas",
       "Marsupiales",
@@ -183,7 +183,7 @@
   },
   {
     "date": "2026-12-13",
-    "clue": "Unidad que mide la actividad radiactiva, llamada así en honor a un físico francés",
+    "clue": "Unidad del Sistema Internacional que mide la actividad radiactiva, llamada así en honor a un físico francés",
     "options": [
       "Becquerel",
       "Curie",
@@ -209,11 +209,11 @@
   },
   {
     "date": "2026-12-14",
-    "clue": "Galaxia más cercana a la Vía Láctea, con la que eventualmente colisionará",
+    "clue": "Gran galaxia espiral más cercana a la Vía Láctea, a unos 2,5 millones de años luz de distancia",
     "options": [
       "Andrómeda",
       "Triángulo",
-      "Nube de Magallanes",
+      "Gran Nube de Magallanes",
       "Sombrero"
     ],
     "answer": "Andrómeda",
@@ -300,7 +300,7 @@
   },
   {
     "date": "2026-12-16",
-    "clue": "Familia italiana de luthiers de Cremona a la que perteneció Antonio, el más famoso fabricante de violines de la historia",
+    "clue": "Familia italiana de luthiers de Cremona de la que fue miembro Antonio (fallecido en 1737), cuyos violines alcanzan hoy precios de millones de dólares",
     "options": [
       "Stradivari",
       "Guarneri",
@@ -313,7 +313,7 @@
   },
   {
     "date": "2026-12-17",
-    "clue": "Director de cine autor de '2001: Odisea del espacio' y 'La naranja mecánica'",
+    "clue": "Director de cine autor de 'La naranja mecánica' (1971) y 'El resplandor' (1980)",
     "options": [
       "Stanley Kubrick",
       "Alfred Hitchcock",
@@ -339,7 +339,7 @@
   },
   {
     "date": "2026-12-17",
-    "clue": "Director mexicano que ganó el Óscar a mejor película de habla no inglesa por 'El laberinto del fauno' y, años después, el de mejor película por 'La forma del agua'",
+    "clue": "Director mexicano de 'El laberinto del fauno' que años después ganó los Óscar a mejor director y a mejor película por 'La forma del agua'",
     "options": [
       "Guillermo del Toro",
       "Alfonso Cuarón",
@@ -378,7 +378,7 @@
   },
   {
     "date": "2026-12-18",
-    "clue": "Puntaje máximo posible en un solo juego de bolos (boliche), con pleno en los diez cuadros",
+    "clue": "Puntaje máximo posible en un solo juego de bolos (boliche), logrado con 12 plenos consecutivos",
     "options": [
       "300",
       "180",
@@ -456,7 +456,7 @@
   },
   {
     "date": "2026-12-20",
-    "clue": "Sigla del protocolo que cifra la comunicación entre el navegador y un sitio web, mostrado como un candado en la barra de direcciones",
+    "clue": "Sigla de la versión segura del protocolo de transferencia de hipertexto, que cifra la navegación web entre el navegador y un sitio mediante TLS",
     "options": [
       "HTTPS",
       "SSL",
@@ -469,7 +469,7 @@
   },
   {
     "date": "2026-12-21",
-    "clue": "Alfabeto más antiguo todavía en uso indirecto hoy, origen tanto del alfabeto griego como del latino",
+    "clue": "Antiguo alfabeto de 22 consonantes difundido por los navegantes del Mediterráneo oriental, del que desciende el alfabeto griego y, a través de este, el latino",
     "options": [
       "Alfabeto fenicio",
       "Alfabeto arameo",
@@ -484,18 +484,18 @@
     "date": "2026-12-21",
     "clue": "Única de las Siete Maravillas del Mundo Antiguo que sigue en pie hoy",
     "options": [
-      "Pirámide de Guiza",
+      "Gran Pirámide de Guiza",
       "Coloso de Rodas",
       "Faro de Alejandría",
       "Jardines Colgantes de Babilonia"
     ],
-    "answer": "Pirámide de Guiza",
+    "answer": "Gran Pirámide de Guiza",
     "cat": "Cultura",
     "dif": "extrema"
   },
   {
     "date": "2026-12-21",
-    "clue": "Reina que gobernó Inglaterra durante 63 años en el siglo XIX, un reinado tan largo que le dio nombre a toda una época",
+    "clue": "Reina que gobernó el Reino Unido durante más de 63 años, entre 1837 y 1901, un reinado tan largo que le dio nombre a toda una época",
     "options": [
       "Reina Victoria",
       "Reina Isabel I",
@@ -560,7 +560,7 @@
   },
   {
     "date": "2026-12-23",
-    "clue": "Tratado de 1959 que reservó la Antártida exclusivamente para la investigación científica pacífica, congelando cualquier reclamo de soberanía",
+    "clue": "Acuerdo firmado en 1959 que reservó la Antártida para fines pacíficos y la libertad de investigación científica, congelando cualquier reclamo de soberanía",
     "options": [
       "Tratado Antártico",
       "Protocolo de Madrid",
@@ -586,7 +586,7 @@
   },
   {
     "date": "2026-12-24",
-    "clue": "Período de violencia extrema durante la Revolución Francesa, liderado por Robespierre entre 1793 y 1794",
+    "clue": "Período de violencia extrema durante la Revolución Francesa, dominado por Robespierre y el Comité de Salvación Pública entre 1793 y 1794",
     "options": [
       "El Terror",
       "La Vendée",
@@ -638,20 +638,20 @@
   },
   {
     "date": "2026-12-25",
-    "clue": "Nombre del punto del océano Pacífico más alejado de cualquier costa, usado como 'cementerio' de satélites al reingresar a la atmósfera",
+    "clue": "Nombre del lugar del océano Pacífico más alejado de cualquier costa, usado como 'cementerio' de naves espaciales y satélites al reingresar a la atmósfera",
     "options": [
-      "Point Nemo",
+      "Punto Nemo",
       "Triángulo de las Bermudas",
       "Fosa de las Marianas",
       "Isla de Pascua"
     ],
-    "answer": "Point Nemo",
+    "answer": "Punto Nemo",
     "cat": "Geografía",
     "dif": "extrema"
   },
   {
     "date": "2026-12-25",
-    "clue": "Único boxeador de los pesos pesados en retirarse invicto tras toda su carrera profesional, con récord de 49 victorias sin derrotas",
+    "clue": "Campeón mundial de los pesos pesados que se retiró invicto en 1956, con récord de 49 victorias sin derrotas",
     "options": [
       "Rocky Marciano",
       "Muhammad Ali",
@@ -668,8 +668,8 @@
     "options": [
       "La Revuelta de los Campesinos",
       "La Rebelión de Jack Cade",
-      "La Guerra de las Rosas",
-      "El Motín de la Pólvora"
+      "La Guerra de las Dos Rosas",
+      "La Conspiración de la Pólvora"
     ],
     "answer": "La Revuelta de los Campesinos",
     "cat": "Historia",
@@ -677,7 +677,7 @@
   },
   {
     "date": "2026-12-26",
-    "clue": "Dinastía china bajo la cual se reconstruyó en piedra la mayor parte de la Gran Muralla que se conserva hoy",
+    "clue": "Dinastía china bajo la cual se levantaron, en ladrillo y piedra, los tramos más extensos de la Gran Muralla",
     "options": [
       "Dinastía Ming",
       "Dinastía Qin",
@@ -755,7 +755,7 @@
   },
   {
     "date": "2026-12-28",
-    "clue": "Mar de arena continuo más extenso del mundo, ubicado en el sureste de la Península Arábiga",
+    "clue": "Mar de arena continuo más extenso del mundo, ubicado en el sur de la Península Arábiga",
     "options": [
       "Rub al-Jali",
       "Desierto de Siria",
@@ -833,7 +833,7 @@
   },
   {
     "date": "2026-12-30",
-    "clue": "Molécula que actúa como principal fuente de energía inmediata de las células, conocida por sus siglas de tres letras",
+    "clue": "Molécula conocida como la 'moneda energética' de la célula, formada por adenina, ribosa y tres grupos fosfato",
     "options": [
       "ATP",
       "ADP",
@@ -872,7 +872,7 @@
   },
   {
     "date": "2026-12-31",
-    "clue": "Teoría geológica que explica el movimiento de los continentes sobre placas que flotan encima del manto terrestre",
+    "clue": "Teoría geológica según la cual la litosfera terrestre está dividida en grandes placas rígidas que se desplazan lentamente sobre la astenosfera y arrastran a los continentes",
     "options": [
       "Tectónica de placas",
       "Deriva continental",
@@ -911,7 +911,7 @@
   },
   {
     "date": "2027-01-01",
-    "clue": "Primera nave espacial en salir formalmente del Sistema Solar y entrar al espacio interestelar, lanzada en 1977",
+    "clue": "Primera nave espacial en cruzar la heliopausa y entrar al espacio interestelar (en 2012), lanzada en 1977",
     "options": [
       "Voyager 1",
       "Pioneer 10",
@@ -950,7 +950,7 @@
   },
   {
     "date": "2027-01-02",
-    "clue": "Escultor florentino del Renacimiento autor de las puertas de bronce del Baptisterio de Florencia, apodadas 'Puerta del Paraíso' por Miguel Ángel",
+    "clue": "Escultor florentino del Renacimiento cuyas puertas de bronce para el Baptisterio de Florencia incluyen la llamada 'Puerta del Paraíso', apodo que según la tradición le dio Miguel Ángel",
     "options": [
       "Lorenzo Ghiberti",
       "Donatello",
@@ -976,12 +976,12 @@
   },
   {
     "date": "2027-01-03",
-    "clue": "Movimiento artístico centroeuropeo de fines del siglo XIX que rompía con el arte académico oficial, con Gustav Klimt como figura central en Viena",
+    "clue": "Movimiento artístico fundado en Viena en 1897 por artistas que rompieron con el arte académico oficial, y cuyo primer presidente fue Gustav Klimt",
     "options": [
       "Secesión vienesa",
       "Art Nouveau",
       "Bauhaus",
-      "Jugendstil"
+      "Fauvismo"
     ],
     "answer": "Secesión vienesa",
     "cat": "Arte",
@@ -1015,7 +1015,7 @@
   },
   {
     "date": "2027-01-04",
-    "clue": "Escritor checo que escribía en alemán, autor de 'La metamorfosis', sobre un hombre que amanece convertido en un insecto gigante",
+    "clue": "Escritor nacido en Praga que escribía en alemán, autor de 'La metamorfosis', sobre un hombre que amanece convertido en un insecto gigante",
     "options": [
       "Franz Kafka",
       "Thomas Mann",
@@ -1028,7 +1028,7 @@
   },
   {
     "date": "2027-01-04",
-    "clue": "Escritora estadounidense que ganó el premio Pulitzer en 1961 por su única novela publicada en vida, sobre el racismo en el sur de Estados Unidos",
+    "clue": "Escritora estadounidense que ganó el premio Pulitzer en 1961 por su novela de 1960 sobre el racismo en el sur de Estados Unidos",
     "options": [
       "Harper Lee",
       "Toni Morrison",
@@ -1041,7 +1041,7 @@
   },
   {
     "date": "2027-01-04",
-    "clue": "Novela de Fiódor Dostoyevski sobre un estudiante que comete un asesinato y es atormentado por la culpa",
+    "clue": "Novela de Fiódor Dostoyevski sobre un exestudiante que comete un asesinato y es atormentado por la culpa",
     "options": [
       "Crimen y castigo",
       "Los hermanos Karamázov",
@@ -1054,7 +1054,7 @@
   },
   {
     "date": "2027-01-05",
-    "clue": "Compositor alemán que compuso su Novena Sinfonía ya completamente sordo, en la última etapa de su vida",
+    "clue": "Compositor alemán que compuso su Novena Sinfonía ya casi totalmente sordo, en la última etapa de su vida",
     "options": [
       "Ludwig van Beethoven",
       "Johannes Brahms",
@@ -1093,7 +1093,7 @@
   },
   {
     "date": "2027-01-06",
-    "clue": "Cantante y compositora estadounidense conocida como la 'Reina del Soul', autora del himno 'Respect'",
+    "clue": "Cantante estadounidense conocida como la 'Reina del Soul', cuya versión de 'Respect' (1967) se convirtió en un himno",
     "options": [
       "Aretha Franklin",
       "Diana Ross",
@@ -1171,7 +1171,7 @@
   },
   {
     "date": "2027-01-08",
-    "clue": "Copa que enfrenta cada dos años a un equipo de golfistas de Europa contra uno de Estados Unidos",
+    "clue": "Copa de golf masculino que enfrenta cada dos años a un equipo de Europa contra uno de Estados Unidos",
     "options": [
       "Ryder Cup",
       "Copa Solheim",
@@ -1301,14 +1301,14 @@
   },
   {
     "date": "2027-01-11",
-    "clue": "Unidad básica de información en computación cuántica, capaz de representar 0 y 1 a la vez por superposición",
+    "clue": "Unidad básica de información en computación cuántica, que puede encontrarse en una superposición de los estados 0 y 1",
     "options": [
-      "Qubit",
+      "Cúbit",
       "Bit",
       "Byte",
       "Qword"
     ],
-    "answer": "Qubit",
+    "answer": "Cúbit",
     "cat": "Tecnología",
     "dif": "extrema"
   },
@@ -1323,6 +1323,1332 @@
     ],
     "answer": "HTML",
     "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-12",
+    "clue": "Batalla naval de 1571 en la que una flota de la Liga Santa, al mando de Juan de Austria, derrotó a la armada otomana",
+    "options": [
+      "Lepanto",
+      "Actium",
+      "Salamina",
+      "Trafalgar"
+    ],
+    "answer": "Lepanto",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-12",
+    "clue": "Capital de Burkina Faso, país del Sahel que hasta 1984 se llamó Alto Volta",
+    "options": [
+      "Uagadugú",
+      "Bamako",
+      "Niamey",
+      "Acra"
+    ],
+    "answer": "Uagadugú",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-12",
+    "clue": "Ley de los gases que establece que, a temperatura constante, la presión y el volumen son inversamente proporcionales",
+    "options": [
+      "Ley de Boyle",
+      "Ley de Charles",
+      "Ley de Avogadro",
+      "Ley de Graham"
+    ],
+    "answer": "Ley de Boyle",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-13",
+    "clue": "Tipo de estrella de neutrones con un campo magnético extremadamente intenso",
+    "options": [
+      "Magnetar",
+      "Púlsar",
+      "Cuásar",
+      "Blázar"
+    ],
+    "answer": "Magnetar",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-13",
+    "clue": "Creador de la World Wide Web en 1989 mientras trabajaba en el CERN",
+    "options": [
+      "Tim Berners-Lee",
+      "Vint Cerf",
+      "Marc Andreessen",
+      "Linus Torvalds"
+    ],
+    "answer": "Tim Berners-Lee",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-13",
+    "clue": "Monstruo marino de la Odisea que, junto a Escila, amenazaba a los navegantes en un estrecho que la tradición identifica con el de Mesina",
+    "options": [
+      "Caribdis",
+      "Caronte",
+      "Cerbero",
+      "Equidna"
+    ],
+    "answer": "Caribdis",
+    "cat": "Mitología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-14",
+    "clue": "Escritor italiano autor de 'El nombre de la rosa', novela histórica ambientada en una abadía medieval",
+    "options": [
+      "Umberto Eco",
+      "Italo Calvino",
+      "Primo Levi",
+      "Alberto Moravia"
+    ],
+    "answer": "Umberto Eco",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-14",
+    "clue": "Arquitecto florentino que construyó la cúpula de la catedral de Santa María del Fiore",
+    "options": [
+      "Filippo Brunelleschi",
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Andrea Palladio"
+    ],
+    "answer": "Filippo Brunelleschi",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-14",
+    "clue": "Compositor francés del 'Bolero' (1928), una pieza que repite sus dos melodías sobre un mismo ritmo de tambor, con crescendo continuo",
+    "options": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Erik Satie",
+      "Camille Saint-Saëns"
+    ],
+    "answer": "Maurice Ravel",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-15",
+    "clue": "Primer largometraje animado de Walt Disney, estrenado en 1937",
+    "options": [
+      "Blancanieves y los siete enanitos",
+      "Pinocho",
+      "Fantasía",
+      "Dumbo"
+    ],
+    "answer": "Blancanieves y los siete enanitos",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-15",
+    "clue": "Gimnasta rumana que obtuvo la primera puntuación perfecta de 10 en la historia de la gimnasia olímpica, en Montreal 1976",
+    "options": [
+      "Nadia Comăneci",
+      "Olga Korbut",
+      "Simone Biles",
+      "Larisa Látynina"
+    ],
+    "answer": "Nadia Comăneci",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-15",
+    "clue": "Pensadora alemana (nacionalizada estadounidense) que popularizó la expresión 'banalidad del mal' al cubrir el juicio a Eichmann",
+    "options": [
+      "Hannah Arendt",
+      "Simone de Beauvoir",
+      "Simone Weil",
+      "Martha Nussbaum"
+    ],
+    "answer": "Hannah Arendt",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-16",
+    "clue": "Interjección española que expresa un deseo y procede de una expresión árabe que invoca la voluntad de Dios",
+    "options": [
+      "Ojalá",
+      "Olé",
+      "Hala",
+      "Quizás"
+    ],
+    "answer": "Ojalá",
+    "cat": "Cultura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-16",
+    "clue": "Emperador romano que instauró la tetrarquía en el año 293 para gobernar un imperio demasiado extenso",
+    "options": [
+      "Diocleciano",
+      "Constantino",
+      "Teodosio",
+      "Septimio Severo"
+    ],
+    "answer": "Diocleciano",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-16",
+    "clue": "Nombre que recuperó en 2022 la capital de Kazajistán, tras haberse llamado Nursultán",
+    "options": [
+      "Astaná",
+      "Almaty",
+      "Taskent",
+      "Biskek"
+    ],
+    "answer": "Astaná",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-17",
+    "clue": "Unidad del Sistema Internacional para la frecuencia, equivalente a un ciclo por segundo",
+    "options": [
+      "Hercio (hertz)",
+      "Pascal",
+      "Julio",
+      "Vatio"
+    ],
+    "answer": "Hercio (hertz)",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-17",
+    "clue": "Región helada más allá de la órbita de Neptuno donde habitan Plutón, Haumea y Makemake",
+    "options": [
+      "Cinturón de Kuiper",
+      "Nube de Oort",
+      "Cinturón de asteroides",
+      "Nube de Hills"
+    ],
+    "answer": "Cinturón de Kuiper",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-17",
+    "clue": "Ataque que satura un servidor con tráfico desde muchos equipos a la vez para dejarlo fuera de servicio",
+    "options": [
+      "DDoS",
+      "Ransomware",
+      "Spyware",
+      "Keylogger"
+    ],
+    "answer": "DDoS",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-18",
+    "clue": "Diosa egipcia con cabeza de leona, asociada con la guerra y la sanación",
+    "options": [
+      "Sejmet",
+      "Bastet",
+      "Isis",
+      "Hathor"
+    ],
+    "answer": "Sejmet",
+    "cat": "Mitología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-18",
+    "clue": "Poeta peruano autor de 'Los heraldos negros' y 'Trilce'",
+    "options": [
+      "César Vallejo",
+      "Mario Vargas Llosa",
+      "Ricardo Palma",
+      "José María Arguedas"
+    ],
+    "answer": "César Vallejo",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-18",
+    "clue": "Pintor francés autor de 'La libertad guiando al pueblo' (1830)",
+    "options": [
+      "Eugène Delacroix",
+      "Théodore Géricault",
+      "Gustave Courbet",
+      "Jacques-Louis David"
+    ],
+    "answer": "Eugène Delacroix",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-19",
+    "clue": "Compositor ruso de 'La consagración de la primavera', cuyo estreno en 1913 provocó un escándalo",
+    "options": [
+      "Ígor Stravinski",
+      "Serguéi Prokófiev",
+      "Dmitri Shostakóvich",
+      "Serguéi Rajmáninov"
+    ],
+    "answer": "Ígor Stravinski",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-19",
+    "clue": "Director argentino de 'Nueve reinas' (2000), un thriller sobre estafadores en Buenos Aires",
+    "options": [
+      "Fabián Bielinsky",
+      "Juan José Campanella",
+      "Damián Szifron",
+      "Pablo Trapero"
+    ],
+    "answer": "Fabián Bielinsky",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-19",
+    "clue": "Maratonista etíope que ganó el oro olímpico en Roma 1960 corriendo descalzo",
+    "options": [
+      "Abebe Bikila",
+      "Haile Gebrselassie",
+      "Emil Zátopek",
+      "Kenenisa Bekele"
+    ],
+    "answer": "Abebe Bikila",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-20",
+    "clue": "Filósofo inglés autor de 'Leviatán' (1651), quien describió la vida sin Estado como 'solitaria, pobre, desagradable, brutal y breve' (según la traducción habitual)",
+    "options": [
+      "Thomas Hobbes",
+      "John Locke",
+      "David Hume",
+      "Francis Bacon"
+    ],
+    "answer": "Thomas Hobbes",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-20",
+    "clue": "Destilado de uva cuyo origen se disputan Perú y Chile",
+    "options": [
+      "Pisco",
+      "Cachaça",
+      "Tequila",
+      "Singani"
+    ],
+    "answer": "Pisco",
+    "cat": "Cultura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-20",
+    "clue": "Dinastía china de 618 a 907, época de esplendor de la poesía y de la Ruta de la Seda, con capital en Chang'an",
+    "options": [
+      "Tang",
+      "Han",
+      "Song",
+      "Qing"
+    ],
+    "answer": "Tang",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-21",
+    "clue": "Capital de Bután, reino del Himalaya que mide su progreso con la 'felicidad nacional bruta'",
+    "options": [
+      "Timbu",
+      "Katmandú",
+      "Colombo",
+      "Daca"
+    ],
+    "answer": "Timbu",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-21",
+    "clue": "Fenómeno por el cual ciertos materiales conducen la electricidad sin resistencia por debajo de una temperatura crítica",
+    "options": [
+      "Superconductividad",
+      "Semiconductividad",
+      "Piezoelectricidad",
+      "Ferromagnetismo"
+    ],
+    "answer": "Superconductividad",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-21",
+    "clue": "Rover de la NASA que aterrizó en el cráter Jezero de Marte en febrero de 2021",
+    "options": [
+      "Perseverance",
+      "Curiosity",
+      "Opportunity",
+      "Spirit"
+    ],
+    "answer": "Perseverance",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-22",
+    "clue": "Algoritmo de ordenamiento ideado por Tony Hoare hacia 1960 que parte la lista alrededor de un pivote",
+    "options": [
+      "Quicksort",
+      "Mergesort",
+      "Heapsort",
+      "Burbuja"
+    ],
+    "answer": "Quicksort",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-22",
+    "clue": "En la mitología griega, río del inframundo cuyas aguas provocaban el olvido",
+    "options": [
+      "Leteo",
+      "Aqueronte",
+      "Estigia",
+      "Cocito"
+    ],
+    "answer": "Leteo",
+    "cat": "Mitología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-22",
+    "clue": "Escritor mexicano autor de 'Pedro Páramo' y 'El llano en llamas'",
+    "options": [
+      "Juan Rulfo",
+      "Carlos Fuentes",
+      "Octavio Paz",
+      "Juan José Arreola"
+    ],
+    "answer": "Juan Rulfo",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-23",
+    "clue": "Pintor argentino autor de 'Sin pan y sin trabajo' (1894), una escena de realismo social",
+    "options": [
+      "Ernesto de la Cárcova",
+      "Cándido López",
+      "Prilidiano Pueyrredón",
+      "Antonio Berni"
+    ],
+    "answer": "Ernesto de la Cárcova",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-23",
+    "clue": "Compositor uruguayo del tango 'La cumparsita', que escribió siendo estudiante de arquitectura como marcha para una comparsa de carnaval",
+    "options": [
+      "Gerardo Matos Rodríguez",
+      "Carlos Gardel",
+      "Julio Sosa",
+      "Eduardo Mateo"
+    ],
+    "answer": "Gerardo Matos Rodríguez",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-23",
+    "clue": "Película de 2004 dirigida por Alejandro Amenábar, con Javier Bardem, ganadora del Óscar a mejor película extranjera",
+    "options": [
+      "Mar adentro",
+      "Los otros",
+      "Volver",
+      "Abre los ojos"
+    ],
+    "answer": "Mar adentro",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-24",
+    "clue": "Piloto británico que en 2020 igualó los siete títulos mundiales de Fórmula 1 de Michael Schumacher",
+    "options": [
+      "Lewis Hamilton",
+      "Jenson Button",
+      "Nigel Mansell",
+      "Damon Hill"
+    ],
+    "answer": "Lewis Hamilton",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-24",
+    "clue": "Filósofo español autor de 'La rebelión de las masas' y de la frase 'yo soy yo y mi circunstancia'",
+    "options": [
+      "José Ortega y Gasset",
+      "Miguel de Unamuno",
+      "María Zambrano",
+      "Julián Marías"
+    ],
+    "answer": "José Ortega y Gasset",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-24",
+    "clue": "Tratado de 1713 que cerró la Guerra de Sucesión Española y cedió Gibraltar a Gran Bretaña",
+    "options": [
+      "Utrecht",
+      "Rastatt",
+      "Nimega",
+      "Ryswick"
+    ],
+    "answer": "Utrecht",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-25",
+    "clue": "Capital de Eritrea, ciudad de arquitectura italiana modernista declarada Patrimonio de la Humanidad",
+    "options": [
+      "Asmara",
+      "Yibuti",
+      "Adís Abeba",
+      "Jartum"
+    ],
+    "answer": "Asmara",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-25",
+    "clue": "Famoso experimento mental de 1935 sobre superposición cuántica con un felino encerrado en una caja",
+    "options": [
+      "Gato de Schrödinger",
+      "Demonio de Maxwell",
+      "Paradoja EPR",
+      "Cuarto chino"
+    ],
+    "answer": "Gato de Schrödinger",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-25",
+    "clue": "Luna más grande de Neptuno, de órbita retrógrada, probablemente capturada de la periferia del Sistema Solar",
+    "options": [
+      "Tritón",
+      "Nereida",
+      "Proteo",
+      "Larisa"
+    ],
+    "answer": "Tritón",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-26",
+    "clue": "Arquitectura de procesadores de bajo consumo, diseñada en el Reino Unido, presente en casi todos los teléfonos móviles",
+    "options": [
+      "ARM",
+      "x86",
+      "MIPS",
+      "PowerPC"
+    ],
+    "answer": "ARM",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-26",
+    "clue": "Nombre maya de la serpiente emplumada, equivalente a Quetzalcóatl",
+    "options": [
+      "Kukulcán",
+      "Itzamná",
+      "Chaac",
+      "Ah Puch"
+    ],
+    "answer": "Kukulcán",
+    "cat": "Mitología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-26",
+    "clue": "Novela colombiana de 1924 ambientada en los llanos y la selva amazónica, sobre la explotación del caucho",
+    "options": [
+      "La vorágine",
+      "Doña Bárbara",
+      "María",
+      "Cumandá"
+    ],
+    "answer": "La vorágine",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-27",
+    "clue": "Pintor uruguayo creador del 'universalismo constructivo', cuyo taller de Montevideo formó a toda una generación de artistas",
+    "options": [
+      "Joaquín Torres García",
+      "Pedro Figari",
+      "Rafael Barradas",
+      "Carlos Páez Vilaró"
+    ],
+    "answer": "Joaquín Torres García",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-27",
+    "clue": "Compositor argentino de la música de 'Alfonsina y el mar' y de la 'Misa criolla'",
+    "options": [
+      "Ariel Ramírez",
+      "Atahualpa Yupanqui",
+      "Eduardo Falú",
+      "Osvaldo Pugliese"
+    ],
+    "answer": "Ariel Ramírez",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-27",
+    "clue": "Película de ciencia ficción de 1968 en la que la supercomputadora HAL 9000 se rebela contra la tripulación de la nave Discovery",
+    "options": [
+      "2001: Odisea del espacio",
+      "La naranja mecánica",
+      "El resplandor",
+      "Barry Lyndon"
+    ],
+    "answer": "2001: Odisea del espacio",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-28",
+    "clue": "Tenista argentina campeona del US Open en 1990",
+    "options": [
+      "Gabriela Sabatini",
+      "Paola Suárez",
+      "Gisela Dulko",
+      "Florencia Labat"
+    ],
+    "answer": "Gabriela Sabatini",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-28",
+    "clue": "Filósofo romano, encarcelado y ejecutado bajo el rey Teodorico, autor de 'La consolación de la filosofía'",
+    "options": [
+      "Boecio",
+      "Séneca",
+      "Cicerón",
+      "Plotino"
+    ],
+    "answer": "Boecio",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-28",
+    "clue": "Principal líder de la revolución de esclavos en la colonia francesa de Saint-Domingue, que murió preso en Francia antes de la independencia de Haití",
+    "options": [
+      "Toussaint Louverture",
+      "Jean-Jacques Dessalines",
+      "Henri Christophe",
+      "Alexandre Pétion"
+    ],
+    "answer": "Toussaint Louverture",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-29",
+    "clue": "Vía artificial inaugurada en 1869 que une el Mediterráneo con el mar Rojo",
+    "options": [
+      "Suez",
+      "Panamá",
+      "Corinto",
+      "Kiel"
+    ],
+    "answer": "Suez",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-29",
+    "clue": "Unión entre átomos en la que se comparten pares de electrones",
+    "options": [
+      "Enlace covalente",
+      "Enlace iónico",
+      "Enlace metálico",
+      "Puente de hidrógeno"
+    ],
+    "answer": "Enlace covalente",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-29",
+    "clue": "Astrónomo danés cuyas mediciones, las más precisas previas al telescopio, usó Kepler para formular sus leyes",
+    "options": [
+      "Tycho Brahe",
+      "Giovanni Cassini",
+      "Edmond Halley",
+      "William Herschel"
+    ],
+    "answer": "Tycho Brahe",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-30",
+    "clue": "Lenguaje lanzado en 1957 por IBM para cálculo científico, considerado el primer lenguaje de alto nivel de uso extendido",
+    "options": [
+      "Fortran",
+      "COBOL",
+      "Lisp",
+      "Pascal"
+    ],
+    "answer": "Fortran",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-30",
+    "clue": "En la mitología nórdica, gran salón donde Odín recibe a los guerreros caídos en combate",
+    "options": [
+      "Valhalla",
+      "Asgard",
+      "Midgard",
+      "Helheim"
+    ],
+    "answer": "Valhalla",
+    "cat": "Mitología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-30",
+    "clue": "Novela de Ricardo Güiraldes de 1926 sobre un joven que aprende de un baqueano el oficio de gaucho",
+    "options": [
+      "Don Segundo Sombra",
+      "Martín Fierro",
+      "Facundo",
+      "Santos Vega"
+    ],
+    "answer": "Don Segundo Sombra",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-31",
+    "clue": "Arquitecto suizo-francés autor de la Villa Saboya y creador del sistema de proporciones llamado Modulor",
+    "options": [
+      "Le Corbusier",
+      "Mies van der Rohe",
+      "Walter Gropius",
+      "Frank Lloyd Wright"
+    ],
+    "answer": "Le Corbusier",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-31",
+    "clue": "Álbum de 1959 de Miles Davis, considerado uno de los mejores y más vendidos discos de jazz de la historia",
+    "options": [
+      "Kind of Blue",
+      "Time Out",
+      "A Love Supreme",
+      "Bitches Brew"
+    ],
+    "answer": "Kind of Blue",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-01-31",
+    "clue": "Dúo de cineastas responsable de la trilogía original de 'Matrix'",
+    "options": [
+      "Wachowski",
+      "Coen",
+      "Russo",
+      "Farrelly"
+    ],
+    "answer": "Wachowski",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-01",
+    "clue": "Selección que ganó en 1995 el Mundial de rugby jugado en su propio país, con Mandela entregando el trofeo",
+    "options": [
+      "Sudáfrica",
+      "Nueva Zelanda",
+      "Australia",
+      "Inglaterra"
+    ],
+    "answer": "Sudáfrica",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-01",
+    "clue": "Filósofo holandés del siglo XVII autor de una 'Ética demostrada según el orden geométrico'",
+    "options": [
+      "Baruch Spinoza",
+      "Gottfried Leibniz",
+      "René Descartes",
+      "Immanuel Kant"
+    ],
+    "answer": "Baruch Spinoza",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-01",
+    "clue": "Imperio de África Occidental cuyo gobernante Mansa Musa asombró a El Cairo con su oro en la peregrinación de 1324",
+    "options": [
+      "Malí",
+      "Songhay",
+      "Ghana",
+      "Axum"
+    ],
+    "answer": "Malí",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-02",
+    "clue": "El mayor de los Grandes Lagos de Norteamérica y mayor lago de agua dulce del mundo por superficie",
+    "options": [
+      "Superior",
+      "Hurón",
+      "Míchigan",
+      "Erie"
+    ],
+    "answer": "Superior",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-02",
+    "clue": "Proceso por el cual una célula engulle partículas sólidas rodeándolas con su membrana",
+    "options": [
+      "Fagocitosis",
+      "Pinocitosis",
+      "Exocitosis",
+      "Ósmosis"
+    ],
+    "answer": "Fagocitosis",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-02",
+    "clue": "Supergigante roja que marca el corazón de la constelación del Escorpión",
+    "options": [
+      "Antares",
+      "Aldebarán",
+      "Arturo",
+      "Régulo"
+    ],
+    "answer": "Antares",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-03",
+    "clue": "Matemática inglesa del siglo XIX, hija de lord Byron, considerada la primera programadora por sus notas sobre la máquina analítica",
+    "options": [
+      "Ada Lovelace",
+      "Grace Hopper",
+      "Hedy Lamarr",
+      "Margaret Hamilton"
+    ],
+    "answer": "Ada Lovelace",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-03",
+    "clue": "Escritor francés autor de 'En busca del tiempo perdido', cuyo sabor de una magdalena evoca la infancia",
+    "options": [
+      "Marcel Proust",
+      "Gustave Flaubert",
+      "Albert Camus",
+      "Honoré de Balzac"
+    ],
+    "answer": "Marcel Proust",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-03",
+    "clue": "Pintor flamenco del siglo XV autor de 'El matrimonio Arnolfini', famoso por el espejo convexo del fondo",
+    "options": [
+      "Jan van Eyck",
+      "Rogier van der Weyden",
+      "Hans Memling",
+      "Pieter Brueghel"
+    ],
+    "answer": "Jan van Eyck",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-04",
+    "clue": "Compositor y pianista brasileño autor de la música de 'Garota de Ipanema', con letra de Vinicius de Moraes",
+    "options": [
+      "Antônio Carlos Jobim",
+      "João Gilberto",
+      "Caetano Veloso",
+      "Gilberto Gil"
+    ],
+    "answer": "Antônio Carlos Jobim",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-04",
+    "clue": "Actor británico que ganó el Óscar por interpretar a Mahatma Gandhi en la película de 1982",
+    "options": [
+      "Ben Kingsley",
+      "Anthony Hopkins",
+      "Daniel Day-Lewis",
+      "Gary Oldman"
+    ],
+    "answer": "Ben Kingsley",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-04",
+    "clue": "Arquero soviético, el único portero de la historia en ganar el Balón de Oro, en 1963",
+    "options": [
+      "Lev Yashin",
+      "Gordon Banks",
+      "Dino Zoff",
+      "Iker Casillas"
+    ],
+    "answer": "Lev Yashin",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-05",
+    "clue": "Filósofa francesa autora de 'El segundo sexo' (1949)",
+    "options": [
+      "Simone de Beauvoir",
+      "Hannah Arendt",
+      "Simone Weil",
+      "Judith Butler"
+    ],
+    "answer": "Simone de Beauvoir",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-05",
+    "clue": "Batalla del 5 de mayo de 1862 en la que el ejército mexicano frenó a las tropas francesas de Napoleón III",
+    "options": [
+      "Puebla",
+      "Veracruz",
+      "Querétaro",
+      "Chapultepec"
+    ],
+    "answer": "Puebla",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-05",
+    "clue": "Mayor masa de agua interior del planeta: un lago salado entre Rusia, Kazajistán, Turkmenistán, Irán y Azerbaiyán",
+    "options": [
+      "Mar Caspio",
+      "Mar de Aral",
+      "Mar Muerto",
+      "Lago Baikal"
+    ],
+    "answer": "Mar Caspio",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-06",
+    "clue": "Científico alemán que descubrió los rayos X en 1895 y recibió el primer Nobel de Física",
+    "options": [
+      "Wilhelm Röntgen",
+      "Max Planck",
+      "Heinrich Hertz",
+      "Otto Hahn"
+    ],
+    "answer": "Wilhelm Röntgen",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-06",
+    "clue": "Astronauta que en 1983 se convirtió en la primera mujer estadounidense en viajar al espacio",
+    "options": [
+      "Sally Ride",
+      "Valentina Tereshkova",
+      "Mae Jemison",
+      "Christa McAuliffe"
+    ],
+    "answer": "Sally Ride",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-06",
+    "clue": "Protocolo estándar para el envío de correo electrónico entre servidores",
+    "options": [
+      "SMTP",
+      "IMAP",
+      "POP3",
+      "FTP"
+    ],
+    "answer": "SMTP",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-07",
+    "clue": "Escritor guatemalteco, Premio Nobel de Literatura de 1967, autor de 'El señor presidente'",
+    "options": [
+      "Miguel Ángel Asturias",
+      "Augusto Roa Bastos",
+      "Alejo Carpentier",
+      "Ernesto Cardenal"
+    ],
+    "answer": "Miguel Ángel Asturias",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-07",
+    "clue": "Artista japonés del ukiyo-e autor de 'La gran ola de Kanagawa'",
+    "options": [
+      "Hokusai",
+      "Hiroshige",
+      "Utamaro",
+      "Kuniyoshi"
+    ],
+    "answer": "Hokusai",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-07",
+    "clue": "Cantautora chilena autora de 'Gracias a la vida', pionera de la Nueva Canción Latinoamericana",
+    "options": [
+      "Violeta Parra",
+      "Mercedes Sosa",
+      "Gabriela Mistral",
+      "Chavela Vargas"
+    ],
+    "answer": "Violeta Parra",
+    "cat": "Música",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-08",
+    "clue": "Película de Orson Welles de 1941, cuyo protagonista muere pronunciando la palabra 'Rosebud'",
+    "options": [
+      "Ciudadano Kane",
+      "Casablanca",
+      "Vértigo",
+      "Sed de mal"
+    ],
+    "answer": "Ciudadano Kane",
+    "cat": "Cine",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-08",
+    "clue": "Selección que ganó el primer Mundial de fútbol femenino, disputado en China en 1991",
+    "options": [
+      "Estados Unidos",
+      "Noruega",
+      "Alemania",
+      "Suecia"
+    ],
+    "answer": "Estados Unidos",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-08",
+    "clue": "Filósofo alemán autor de 'Ser y tiempo' (1927)",
+    "options": [
+      "Martin Heidegger",
+      "Edmund Husserl",
+      "Karl Jaspers",
+      "Hans-Georg Gadamer"
+    ],
+    "answer": "Martin Heidegger",
+    "cat": "Filosofía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-09",
+    "clue": "Episodio incruento de 1688 que depuso a Jacobo II y afirmó la supremacía del Parlamento inglés",
+    "options": [
+      "Revolución Gloriosa",
+      "Restauración Inglesa",
+      "Guerra de las Dos Rosas",
+      "Conspiración de la Pólvora"
+    ],
+    "answer": "Revolución Gloriosa",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-09",
+    "clue": "Capital de Mongolia, la capital nacional más fría del mundo",
+    "options": [
+      "Ulán Bator",
+      "Astaná",
+      "Pionyang",
+      "Taskent"
+    ],
+    "answer": "Ulán Bator",
+    "cat": "Geografía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-09",
+    "clue": "Magnitud fundamental que indica cuántas partículas hay en un mol de sustancia, unas 6,022 × 10²³",
+    "options": [
+      "Constante de Avogadro",
+      "Constante de Planck",
+      "Constante de Boltzmann",
+      "Constante de Faraday"
+    ],
+    "answer": "Constante de Avogadro",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-10",
+    "clue": "Astrofísica británica que descubrió en 1967 el primer púlsar siendo estudiante de doctorado",
+    "options": [
+      "Jocelyn Bell",
+      "Vera Rubin",
+      "Henrietta Leavitt",
+      "Cecilia Payne"
+    ],
+    "answer": "Jocelyn Bell",
+    "cat": "Astronomía",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-10",
+    "clue": "Computadora electrónica de propósito general completada en 1945 en la Universidad de Pensilvania",
+    "options": [
+      "ENIAC",
+      "UNIVAC",
+      "Colossus",
+      "Altair"
+    ],
+    "answer": "ENIAC",
+    "cat": "Tecnología",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-10",
+    "clue": "Escritor paraguayo autor de 'Yo el Supremo', novela sobre el dictador José Gaspar Rodríguez de Francia",
+    "options": [
+      "Augusto Roa Bastos",
+      "Gabriel Casaccia",
+      "Rubén Bareiro Saguier",
+      "Josefina Plá"
+    ],
+    "answer": "Augusto Roa Bastos",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-11",
+    "clue": "Escultora francesa, discípula y colaboradora de Rodin, autora de 'La edad madura'",
+    "options": [
+      "Camille Claudel",
+      "Berthe Morisot",
+      "Suzanne Valadon",
+      "Rosa Bonheur"
+    ],
+    "answer": "Camille Claudel",
+    "cat": "Arte",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-11",
+    "clue": "Nadador estadounidense que ganó siete medallas de oro en los Juegos Olímpicos de Múnich 1972",
+    "options": [
+      "Mark Spitz",
+      "Michael Phelps",
+      "Ian Thorpe",
+      "Johnny Weissmuller"
+    ],
+    "answer": "Mark Spitz",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-11",
+    "clue": "Conflicto de 1899 a 1902 entre el Imperio británico y las repúblicas de colonos de origen neerlandés en el sur de África",
+    "options": [
+      "Guerra de los Bóeres",
+      "Guerra de los Zulúes",
+      "Guerra de Crimea",
+      "Guerra del Opio"
+    ],
+    "answer": "Guerra de los Bóeres",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-12",
+    "clue": "Radiación electromagnética de mayor energía, emitida por los núcleos atómicos en procesos radiactivos",
+    "options": [
+      "Rayos gamma",
+      "Rayos X",
+      "Rayos ultravioleta",
+      "Microondas"
+    ],
+    "answer": "Rayos gamma",
+    "cat": "Ciencia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-12",
+    "clue": "Escritor ruso autor de 'El maestro y Margarita', en la que el diablo visita la Moscú soviética",
+    "options": [
+      "Mijaíl Bulgákov",
+      "Nikolái Gógol",
+      "Antón Chéjov",
+      "Borís Pasternak"
+    ],
+    "answer": "Mijaíl Bulgákov",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-12",
+    "clue": "Tenista argentino que venció a Roger Federer en la final del US Open 2009",
+    "options": [
+      "Juan Martín del Potro",
+      "David Nalbandian",
+      "Guillermo Coria",
+      "Gastón Gaudio"
+    ],
+    "answer": "Juan Martín del Potro",
+    "cat": "Deportes",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-13",
+    "clue": "Líder indígena aymara que sitió La Paz en 1781 junto a su esposa Bartolina Sisa",
+    "options": [
+      "Túpac Katari",
+      "Túpac Amaru II",
+      "Lautaro",
+      "Manco Inca"
+    ],
+    "answer": "Túpac Katari",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-13",
+    "clue": "Poeta español de la Generación del 27, Premio Nobel de Literatura de 1977",
+    "options": [
+      "Vicente Aleixandre",
+      "Rafael Alberti",
+      "Luis Cernuda",
+      "Jorge Guillén"
+    ],
+    "answer": "Vicente Aleixandre",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-13",
+    "clue": "Líder soviético que en 1956 denunció los crímenes de Stalin en el llamado 'discurso secreto'",
+    "options": [
+      "Nikita Jrushchov",
+      "Leonid Brézhnev",
+      "Gueorgui Malenkov",
+      "Lavrenti Beria"
+    ],
+    "answer": "Nikita Jrushchov",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-14",
+    "clue": "Escritora española autora de 'Nada', Premio Nadal de 1944",
+    "options": [
+      "Carmen Laforet",
+      "Carmen Martín Gaite",
+      "Rosa Chacel",
+      "Ana María Matute"
+    ],
+    "answer": "Carmen Laforet",
+    "cat": "Literatura",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-14",
+    "clue": "Primer emperador de China, unificador del país en el 221 a. C. y enterrado con un ejército de terracota",
+    "options": [
+      "Qin Shi Huang",
+      "Kublai Kan",
+      "Wu Zetian",
+      "Kangxi"
+    ],
+    "answer": "Qin Shi Huang",
+    "cat": "Historia",
+    "dif": "extrema"
+  },
+  {
+    "date": "2027-02-14",
+    "clue": "Político ateniense que impulsó en el 508 a. C. las reformas que dieron origen a la democracia",
+    "options": [
+      "Clístenes",
+      "Pericles",
+      "Solón",
+      "Pisístrato"
+    ],
+    "answer": "Clístenes",
+    "cat": "Historia",
     "dif": "extrema"
   }
 ]
